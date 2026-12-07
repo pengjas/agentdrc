@@ -1,5 +1,9 @@
 # AgentDRC
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.31876-b31b1b.svg)](https://arxiv.org/abs/2611.31876)
+
+Code and benchmark for our paper: **[arXiv:2611.31876](https://arxiv.org/abs/2611.31876)**.
+
 LLM agents that fix **Design Rule Check (DRC) violations** in GDS layouts, plus a benchmark
 for evaluating them. Each agent reads a DRC report, inspects the layout through
 [KLayout](https://www.klayout.de/)-backed tools, edits the geometry, and re-runs DRC to check the fix.
