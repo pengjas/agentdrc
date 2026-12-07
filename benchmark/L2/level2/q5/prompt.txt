@@ -1,0 +1,8 @@
+the input gds file is ./top_cell.gds
+Description: ASAP7 DRC runset
+=======================================
+Top Cell: adder
+=======================================
+--- V1.S.4  |  cell: adder ---
+[0] {'category': 'V1.S.4', 'description': 'V1.S.4 : Min. corner-to-corner spacing between two V1 instances—one with and another without, a 5 nm M2 end-cap : 27nm', 'values': ['edge-pair: (13.5,25.54;13.5,25.542)/(13.482,25.562;13.482,25.56)'], 'cell_name': 'adder', 'parent': None, 'trans': None}
+=======================================

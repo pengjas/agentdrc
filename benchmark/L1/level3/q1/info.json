@@ -1,0 +1,10 @@
+{
+    "init_cell_name": "gcd",
+    "init_errors_num": 5,
+    "steps_by_human": 1,
+    "error_type": [
+        "M3.W.1",
+        "V5.M6.AUX.2"
+    ],
+    "cell_level": "top_cell"
+}

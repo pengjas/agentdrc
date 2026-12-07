@@ -1,0 +1,9 @@
+the input gds file is ./top_cell.gds
+Description: ASAP7 DRC runset
+=======================================
+Top Cell: adder
+=======================================
+--- M4.S.3  |  cell: adder ---
+[0] {'category': 'M4.S.3', 'description': 'M4.S.3 : Min. horizontal tip-to-tip spacing between two M4 on adjacent tracks : 40nm', 'values': ['edge: (13.284,36.978;13.284,36.984)'], 'cell_name': 'adder', 'parent': None, 'trans': None}
+[1] {'category': 'M4.S.3', 'description': 'M4.S.3 : Min. horizontal tip-to-tip spacing between two M4 on adjacent tracks : 40nm', 'values': ['edge: (13.275,36.936;13.275,36.93)'], 'cell_name': 'adder', 'parent': None, 'trans': None}
+=======================================

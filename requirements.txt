@@ -1,0 +1,6 @@
+langchain-core>=0.3
+langgraph>=0.4
+langchain-openai>=0.3
+langchain-google-vertexai>=2.0   # only for --provider google / vertex_maas
+google-auth>=2.0                 # only for --provider google / vertex_maas
+pillow>=10.0                     # only for --vision

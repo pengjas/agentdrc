@@ -1,0 +1,10 @@
+{
+    "error_type": [
+        [
+            "GATE.W.2",
+            "LIG.GATE.A.4",
+            "SRAM.LIG.GATE.OV.2"
+        ]
+    ],
+    "init_errors_num": 3
+}

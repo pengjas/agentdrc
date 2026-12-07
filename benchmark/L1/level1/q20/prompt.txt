@@ -1,0 +1,9 @@
+the input gds file is ./top_cell.gds
+Description: ASAP7 DRC runset
+=======================================
+Top Cell: top_cell
+=======================================
+--- LIG.LISD.OV.1  |  cell: top_cell ---
+[0] {'category': 'LIG.LISD.OV.1', 'description': 'LIG.LISD.OV.1 : Min. overlap between LIG and LISD connected together : 8nm', 'values': ['edge-pair: (0.041,-0.223;0.041,-0.222)|(0.046,-0.216;0.046,-0.217)'], 'cell_name': 'top_cell', 'parent': None, 'trans': None}
+[1] {'category': 'LIG.LISD.OV.1', 'description': 'LIG.LISD.OV.1 : Min. overlap between LIG and LISD connected together : 8nm', 'values': ['edge-pair: (0.041,-0.222;0.04,-0.222)|(0.046,-0.217;0.047,-0.217)'], 'cell_name': 'top_cell', 'parent': None, 'trans': None}
+=======================================

@@ -1,0 +1,9 @@
+{
+    "error_type": [
+        [
+            "PSELECT.GATE.EX.1-2",
+            "PSELECT.W.1"
+        ]
+    ],
+    "init_errors_num": 3
+}

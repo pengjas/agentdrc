@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+results/
+# files produced by the agent/tools when run inside a task directory
+modified.gds
+report.lyrdb
+final_report.lyrdb
+cost.json
+level_*.png

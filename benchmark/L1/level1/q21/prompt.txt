@@ -1,0 +1,9 @@
+the input gds file is ./top_cell.gds
+Description: ASAP7 DRC runset
+=======================================
+Top Cell: top_cell
+=======================================
+--- GCUT.GATE.EX.1  |  cell: top_cell ---
+[0] {'category': 'GCUT.GATE.EX.1', 'description': 'GCUT.GATE.EX.1 : Min. horizontal extension of GCUT past GATE : 17nm', 'values': ['polygon: (0.014,-0.241;0.014,-0.212;0.018,-0.212;0.018,-0.241)'], 'cell_name': 'top_cell', 'parent': None, 'trans': None}
+[1] {'category': 'GCUT.GATE.EX.1', 'description': 'GCUT.GATE.EX.1 : Min. horizontal extension of GCUT past GATE : 17nm', 'values': ['polygon: (0.038,-0.241;0.038,-0.212;0.043,-0.212;0.043,-0.241)'], 'cell_name': 'top_cell', 'parent': None, 'trans': None}
+=======================================
